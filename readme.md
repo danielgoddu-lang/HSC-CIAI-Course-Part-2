@@ -1,0 +1,1 @@
+This repository is for Part 2 of A Catholic Introduction to AI (HSC)
